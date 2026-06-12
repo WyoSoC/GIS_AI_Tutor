@@ -1,0 +1,18 @@
+# Data: PDF books, vector store, ingest logs (3+ GB — not for the repo)
+data/
+
+# Environment / secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Logs & misc
+*.log
+.DS_Store
